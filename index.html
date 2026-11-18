@@ -4,9 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f172a">
-  <link rel="icon" href="data:,">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2367e8f9' stroke-opacity='.45' stroke-width='2'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23a5f3fc'%3EAR%3C/text%3E%3C/svg%3E">
   <meta name="description" content="Adria Rocamora — Cloud Operations Graduate Engineer focused on Azure, Infrastructure as Code and reliable platform operations.">
   <title>Adria Rocamora | Cloud Operations Engineer</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adriarg.github.io/">
+  <meta property="og:title" content="Adria Rocamora | Cloud Operations Engineer">
+  <meta property="og:description" content="Cloud Operations Graduate Engineer at Sage, focused on Azure, Infrastructure as Code and reliable platform operations.">
+  <meta property="og:image" content="https://adriarg.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Adria Rocamora, Cloud Operations Graduate Engineer at Sage">
+  <meta name="twitter:card" content="summary_large_image">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
@@ -43,7 +52,9 @@
     .focus-ring:focus-visible { outline: 2px solid #67e8f9; outline-offset: 3px; }
     .primary-button { background: linear-gradient(110deg, #0891b2, #2563eb); box-shadow: 0 10px 32px rgba(8,145,178,.18); }
     .primary-button:hover { filter: brightness(1.12); }
-    .periodic-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .7rem; }
+    .periodic-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .5rem; }
+    @media (max-width: 539px) { .periodic-grid .skill-card { min-height: 0; padding: .6rem; } .periodic-grid .skill-symbol { font-size: 1.25rem; } }
+    @media (hover: none) { .skill-hint { display: none; } }
     @media (min-width: 540px) { .periodic-grid { grid-template-columns: repeat(3, minmax(0,1fr)); gap: .8rem; } }
     @media (min-width: 760px) { .periodic-grid { grid-template-columns: repeat(4, minmax(0,1fr)); } }
     @media (min-width: 1024px) { .periodic-grid { grid-template-columns: repeat(6, minmax(0,1fr)); gap: .9rem; } }
@@ -87,12 +98,12 @@
 
   <header class="sticky top-0 z-50 border-b border-white/[.07] bg-slate-950/75 backdrop-blur-xl">
     <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
-      <a href="#home" class="site-brand focus-ring rounded-lg" aria-label="Adria Rocamora — Home">
+      <a href="#home" class="site-brand focus-ring rounded-lg" aria-label="Adria Rocamora — Home" data-i18n-aria="aria.brand">
         <span class="site-brand-mark">AR</span>
         <span class="site-brand-name">Adria Rocamora</span>
       </a>
 
-      <nav id="primary-nav" class="hidden items-center gap-7 md:flex" aria-label="Primary navigation">
+      <nav id="primary-nav" class="hidden items-center gap-7 md:flex" aria-label="Primary navigation" data-i18n-aria="aria.primaryNav">
         <a class="nav-link text-sm" href="#home"><span class="nav-index">01</span><span data-i18n="nav.home">Home</span></a>
         <a class="nav-link text-sm" href="#skills"><span class="nav-index">02</span><span data-i18n="nav.skills">Skills</span></a>
         <a class="nav-link text-sm" href="#work"><span class="nav-index">03</span><span data-i18n="nav.work">Projects</span></a>
@@ -101,7 +112,7 @@
       </nav>
 
       <div class="flex items-center gap-2">
-        <div class="flex rounded-xl border border-white/10 bg-white/[.035] p-1" role="group" aria-label="Language">
+        <div class="flex rounded-xl border border-white/10 bg-white/[.035] p-1" role="group" aria-label="Language" data-i18n-aria="aria.language">
           <button class="language-button focus-ring rounded-lg px-2.5 py-1 text-xs font-semibold" type="button" data-language="en" aria-pressed="true">EN</button>
           <button class="language-button focus-ring rounded-lg px-2.5 py-1 text-xs font-semibold" type="button" data-language="es" aria-pressed="false">ES</button>
         </div>
@@ -114,7 +125,7 @@
         </button>
       </div>
     </div>
-    <nav id="mobile-nav" class="hidden border-t border-white/[.07] px-5 py-3 md:hidden" aria-label="Mobile navigation">
+    <nav id="mobile-nav" class="hidden border-t border-white/[.07] px-5 py-3 md:hidden" aria-label="Mobile navigation" data-i18n-aria="aria.mobileNav">
       <div class="mx-auto flex max-w-7xl flex-wrap gap-x-6 gap-y-3">
         <a class="nav-link py-1 text-sm" href="#home"><span class="nav-index">01</span><span data-i18n="nav.home">Home</span></a>
         <a class="nav-link py-1 text-sm" href="#skills"><span class="nav-index">02</span><span data-i18n="nav.skills">Skills</span></a>
@@ -163,7 +174,7 @@
                   <button id="profile-card-close" class="focus-ring grid h-7 w-7 shrink-0 place-items-center rounded-lg border border-white/10 text-slate-400 hover:text-white" type="button" aria-label="Close profile card" data-i18n-aria="photo.close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
                 </div>
                 <dl class="mt-4 space-y-3 text-xs">
-                  <div><dt class="text-slate-500" data-i18n="photo.factRole">Current role</dt><dd class="mt-0.5 font-medium text-slate-200">Cloud Operations Graduate Engineer · Sage</dd></div>
+                  <div><dt class="text-slate-500" data-i18n="photo.factRole">Current role</dt><dd class="mt-0.5 font-medium text-slate-200" data-i18n="photo.factRoleValue">Cloud Operations Graduate Engineer · Sage</dd></div>
                   <div><dt class="text-slate-500" data-i18n="photo.factLocation">Location</dt><dd class="mt-0.5 font-medium text-slate-200" data-i18n="hero.location">Barcelona, Spain</dd></div>
                   <div><dt class="text-slate-500" data-i18n="photo.factFocus">Focus</dt><dd class="mt-0.5 font-medium text-slate-200">Azure · Terraform · SRE</dd></div>
                 </dl>
@@ -172,7 +183,7 @@
                 <p class="text-[10px] font-semibold uppercase tracking-[.18em] text-slate-500" data-i18n="photo.cardLabel">Focus area</p>
                 <p class="mt-1 text-sm font-semibold text-slate-100">Azure <span class="text-cyan-300">·</span> IaC <span class="text-cyan-300">·</span> SRE</p>
               </div>
-              <img src="./profile.png" alt="Portrait of Adria Rocamora" class="relative z-[1] w-full max-h-[490px] object-contain object-bottom drop-shadow-[0_18px_40px_rgba(0,0,0,.35)]" fetchpriority="high">
+              <img src="./profile.png" alt="Portrait of Adria Rocamora" data-i18n-alt="photo.alt" class="relative z-[1] w-full max-h-[490px] object-contain object-bottom drop-shadow-[0_18px_40px_rgba(0,0,0,.35)]" fetchpriority="high">
               <div class="absolute bottom-5 left-5 z-10 rounded-xl border border-white/10 bg-slate-950/70 px-3 py-2 backdrop-blur-md sm:bottom-7 sm:left-7">
                 <p class="text-xs font-medium text-slate-200">Microsoft Azure</p>
                 <p class="mt-0.5 text-[10px] tracking-wide text-slate-500" data-i18n="photo.cloud">Cloud platform operations</p>
@@ -204,7 +215,7 @@
           <p class="stack-count mt-4 text-[11px] tracking-wide text-slate-500"><span id="skill-count">19</span> <span data-i18n="skills.elements">elements</span> <span class="mx-1 text-slate-700">·</span> <span data-i18n="skills.families">5 families</span></p>
         </div>
 
-        <div class="mt-9 flex flex-wrap justify-center gap-2" role="group" aria-label="Filter skills by category">
+        <div class="mt-9 flex flex-wrap justify-center gap-2" role="group" aria-label="Filter skills by category" data-i18n-aria="aria.skillFilter">
           <button class="filter-button focus-ring rounded-full px-4 py-2 text-xs font-medium" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">All skills</button>
           <button class="filter-button focus-ring rounded-full px-4 py-2 text-xs font-medium" type="button" data-filter="cloud" aria-pressed="false" data-i18n="category.cloud">Cloud &amp; IaC</button>
           <button class="filter-button focus-ring rounded-full px-4 py-2 text-xs font-medium" type="button" data-filter="delivery" aria-pressed="false" data-i18n="category.delivery">DevOps &amp; CI/CD</button>
@@ -213,13 +224,13 @@
           <button class="filter-button focus-ring rounded-full px-4 py-2 text-xs font-medium" type="button" data-filter="scripting" aria-pressed="false" data-i18n="category.scripting">Scripting</button>
         </div>
 
-        <div id="skills-grid" class="periodic-grid mx-auto mt-8 max-w-6xl" aria-label="Interactive skills grid"></div>
+        <div id="skills-grid" class="periodic-grid mx-auto mt-8 max-w-6xl" aria-label="Interactive skills grid" data-i18n-aria="aria.skillGrid"></div>
 
         <div id="skill-detail" class="glass mx-auto mt-5 flex max-w-6xl items-center gap-4 rounded-2xl px-4 py-4 sm:px-5" aria-live="polite">
           <span id="skill-detail-symbol" class="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-cyan-300/20 bg-cyan-300/[.07] text-lg font-bold text-cyan-200">+</span>
           <div><p id="skill-detail-name" class="text-sm font-semibold text-slate-100" data-i18n="skills.detailTitle">Explore a skill</p><p id="skill-detail-description" class="mt-1 text-xs leading-5 text-slate-400 sm:text-sm" data-i18n="skills.detailText">Hover, focus or select a tile to read a short description.</p></div>
         </div>
-        <div class="mt-6 flex flex-wrap justify-center gap-x-5 gap-y-2 text-[11px] text-slate-500" aria-label="Skill categories">
+        <div class="mt-6 flex flex-wrap justify-center gap-x-5 gap-y-2 text-[11px] text-slate-500" aria-label="Skill categories" data-i18n-aria="aria.skillCategories">
           <span><i class="fa-solid fa-square text-cyan-300" aria-hidden="true"></i> <span data-i18n="category.cloud">Cloud &amp; IaC</span></span>
           <span><i class="fa-solid fa-square text-blue-300" aria-hidden="true"></i> <span data-i18n="category.delivery">DevOps &amp; CI/CD</span></span>
           <span><i class="fa-solid fa-square text-violet-300" aria-hidden="true"></i> <span data-i18n="category.platform">Platform &amp; security</span></span>
@@ -334,6 +345,8 @@
     </div>
   </footer>
 
+  <a id="back-to-top" href="#home" class="focus-ring fixed bottom-5 right-5 z-40 grid h-11 w-11 place-items-center rounded-xl border border-white/10 bg-slate-950/80 text-slate-200 shadow-xl backdrop-blur-md hover:border-cyan-300/40 hover:text-cyan-200" aria-label="Back to top" data-i18n-aria="footer.top" hidden><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+
   <style>
     .tag { display: inline-flex; align-items: center; border: 1px solid rgba(148,163,184,.14); border-radius: 999px; background: rgba(15,23,42,.55); padding: .38rem .62rem; color: #94a3b8; font-size: .65rem; font-weight: 500; }
     .language-button { color: #94a3b8; }
@@ -385,7 +398,10 @@
         "experience.point5": "Apply Managed Identities and Azure RBAC patterns to support secure service integration and least-privilege access.",
         "experience.point6": "Collaborate across engineering, product and operations teams, and maintain technical runbooks and onboarding documentation.",
         "contact.eyebrow": "Contact", "contact.title": "Let's build reliable things.", "contact.text": "Interested in cloud platform operations, infrastructure automation or service reliability? I'd be glad to connect.", "contact.note": "Barcelona, Spain · Cloud Operations at Sage",
-        "footer.rights": "· All rights reserved", "footer.top": "Back to top"
+        "footer.rights": "· All rights reserved", "footer.top": "Back to top",
+        "photo.factRoleValue": "Cloud Operations Graduate Engineer · Sage", "photo.alt": "Portrait of Adria Rocamora",
+        "aria.brand": "Adria Rocamora — Home", "aria.primaryNav": "Primary navigation", "aria.mobileNav": "Mobile navigation", "aria.language": "Language",
+        "aria.skillFilter": "Filter skills by category", "aria.skillGrid": "Interactive skills grid", "aria.skillCategories": "Skill categories"
       },
       es: {
         skip: "Saltar al contenido",
@@ -414,7 +430,10 @@
         "experience.point5": "Aplico patrones de Managed Identities y Azure RBAC para facilitar integraciones seguras y accesos de mínimo privilegio.",
         "experience.point6": "Colaboro con equipos de ingeniería, producto y operaciones, y mantengo runbooks técnicos y documentación de onboarding.",
         "contact.eyebrow": "Contacto", "contact.title": "Construyamos servicios fiables.", "contact.text": "¿Te interesan las operaciones de plataforma cloud, la automatización de infraestructura o la fiabilidad de servicios? Me encantará conectar.", "contact.note": "Barcelona, España · Cloud Operations en Sage",
-        "footer.rights": "· Todos los derechos reservados", "footer.top": "Volver arriba"
+        "footer.rights": "· Todos los derechos reservados", "footer.top": "Volver arriba",
+        "photo.factRoleValue": "Graduate Engineer de Cloud Operations · Sage", "photo.alt": "Retrato de Adria Rocamora",
+        "aria.brand": "Adria Rocamora — Inicio", "aria.primaryNav": "Navegación principal", "aria.mobileNav": "Navegación móvil", "aria.language": "Idioma",
+        "aria.skillFilter": "Filtrar habilidades por categoría", "aria.skillGrid": "Tabla interactiva de habilidades", "aria.skillCategories": "Categorías de habilidades"
       }
     };
 
@@ -500,6 +519,10 @@
         const value = translations[language][element.dataset.i18nAria];
         if (value) element.setAttribute("aria-label", value);
       });
+      document.querySelectorAll("[data-i18n-alt]").forEach(element => {
+        const value = translations[language][element.dataset.i18nAlt];
+        if (value) element.alt = value;
+      });
       document.querySelectorAll("[data-language]").forEach(button => {
         button.setAttribute("aria-pressed", button.dataset.language === language ? "true" : "false");
       });
@@ -564,6 +587,11 @@
     document.addEventListener("keydown", event => {
       if (event.key === "Escape" && !profileCard.hidden) setProfileCard(false);
     });
+
+    const backToTop = document.getElementById("back-to-top");
+    const toggleBackToTop = () => { backToTop.hidden = window.scrollY < 600; };
+    window.addEventListener("scroll", toggleBackToTop, { passive: true });
+    toggleBackToTop();
 
     activateLink("header-github", SITE_CONFIG.github, "url");
     activateLink("header-linkedin", SITE_CONFIG.linkedin, "url");
